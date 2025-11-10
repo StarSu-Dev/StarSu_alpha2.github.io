@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StarSu</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-top">
+        <div class="logo">StarSu<span></span></div>
+      </div>
+    </header>
+
+    <div class="container">
+      <!-- Кнопка переключения сайдбара -->
+      <button id="toggleSidebarBtn" class="toggle-sidebar-btn">◀</button>
+
+      <!-- Боковое меню -->
+      <aside class="sidebar">
+        <!-- Справочники -->
+        <div class="accordion-section">
+          <button class="accordion-header">Справочники</button>
+          <div class="accordion-content show">
+            <ul>
+              <li><a href="#classes-list">Классы</a></li>
+              <li><a href="#races-list">Расы</a></li>
+              <li><a href="#skills-list">Навыки</a></li>
+              <li><a href="#feats-list">Черты</a></li>
+              <li><a href="#themes-list">Темы</a></li>
+              <li><a href="#gear-list">Снаряжение</a></li>
+              <li><a href="#starships-list">Звездолёты</a></li>
+              <li><a href="#magic-list">Магия и заклинания</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Новичку -->
+        <div class="accordion-section">
+          <button class="accordion-header">Новичку</button>
+          <div class="accordion-content show">
+            <ul>
+              <li><a href="#character-creation">Создание персонажей</a></li>
+              <li><a href="#tactical-rules">Тактические правила</a></li>
+              <li><a href="#formulas">Основные формулы</a></li>
+              <li><a href="#premade-characters">Готовые персонажи</a></li>
+              <li><a href="#faq">Часто задаваемые вопросы</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Статьи -->
+        <div class="accordion-section">
+          <button class="accordion-header">Статьи</button>
+          <div class="accordion-content show">
+            <ul>
+              <li><a href="#bestiary">Бестиарий</a></li>
+              <li><a href="#game-mastering">Ведение игры</a></li>
+              <li><a href="#game-mechanics">Игровые механики</a></li>
+              <li><a href="#game-worlds">Миры игры</a></li>
+              <li><a href="#news">Новости сайта</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Разное -->
+        <div class="accordion-section">
+          <button class="accordion-header">Разное</button>
+          <div class="accordion-content show">
+            <ul>
+              <li><a href="#char_calc">Калькулятор характеристик</a></li>
+              <li><a href="#contacts">Контакты</a></li>
+              <li><a href="#support">Помощь сайту</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Поиск по сайту -->
+        <div class="search-box">
+          <input type="text" placeholder="Поиск по сайту" />
+          <button>Найти</button>
+        </div>
+      </aside>
+
+      <!-- Основной контент -->
+      <main id="content">
+        <div id="loading">Загрузка...</div>
+      </main>
+    </div>
+
+    <footer>
+      <p>
+        © 2025 SF Guide. Неофициальный справочник. Paizo Inc. не участвует в
+        разработке этого сайта.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
